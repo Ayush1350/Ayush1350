@@ -1,82 +1,137 @@
-<h1 align="center">Hey there! <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"> I'm Ayush Patel</h1>
-<h3 align="center">A Passionate Frontend Developer 🚀</h3>
+<!-- ═══════════════════════════════════════════════════════════ -->
+<!--                         HEADER                            -->
+<!-- ═══════════════════════════════════════════════════════════ -->
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&duration=4000&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Frontend+Developer;React+%7C+Next.js+%7C+Tailwind+CSS;Building+Awesome+UIs;Always+Learning+%26+Improving" />
-</p>
+<div align="center">
 
----
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,30:0f172a,60:1d4ed8,100:06b6d4&height=230&section=header&text=AYUSH%20PATEL&fontSize=58&fontColor=ffffff&fontAlignY=35&animation=fadeIn&desc=Software%20Engineer%20%E2%80%A2%20Frontend%20Specialist&descAlignY=56&descSize=19" alt="Ayush Patel - Software Engineer"/>
 
-## 🚀 About Me:
-
-- 💻 Frontend Developer with expertise in **React.js, Next.js, and React Native**.
-- 🎨 Passionate about **responsive and aesthetic UIs** using **Tailwind CSS & Material UI**.
-- 📚 Constantly exploring **new technologies** and **best practices**.
-- 🔥 Enthusiastic about **web & mobile development** and **performance optimization**.
-
----
-
-## 🛠️ Tech Stack & Tools:
-
-### 🚀 Frontend
-
-<p align="left">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white"/>
-  <img src="https://img.shields.io/badge/TailwindCSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Material%20UI-0081CB?style=for-the-badge&logo=mui&logoColor=white"/>
-</p>
-
-### 📱 Mobile Development
+<a href="https://ayush1350.vercel.app/">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&repeat=true&width=850&height=65&lines=Hey+there!+I'm+Ayush+Patel;Software+Engineer+%7C+Frontend+Specialist;2.5%2B+Years+of+Development+Experience;React.js+%E2%80%A2+Next.js+%E2%80%A2+TypeScript;Building+Enterprise+SaaS+Applications;Turning+Complex+Problems+into+Simple+Solutions;Clean+Code.+Scalable+Systems.+Great+Experiences." alt="Animated professional introduction"/>
+</a>
 
 <p>
-  <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-  <img src="https://img.shields.io/badge/Kotlin-0095D5?style=for-the-badge&logo=kotlin&logoColor=white"/>
+  <strong>Software Engineer</strong> •
+  <strong>Problem Solver</strong> •
+  <strong>Continuous Learner</strong>
 </p>
-
-### 🔧 Backend & Databases
 
 <p>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black"/>
+  Building reliable software with modern technologies,
+  thoughtful design, and an engineering-first mindset.
 </p>
 
-### ⚙️ Dev Tools
+<a href="https://ayush1350.vercel.app/">
+  <img src="https://img.shields.io/badge/EXPLORE_MY_PORTFOLIO-0284C7?style=for-the-badge&logo=vercel&logoColor=white" alt="Explore my portfolio"/>
+</a>
+<a href="https://linkedin.com/in/ayush1350">
+  <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+<a href="mailto:ayushpatel2492002@gmail.com">
+  <img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+</a>
 
-<p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white"/>
-</p>
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=ayush1350&label=PROFILE+VIEWS&color=0284c7&style=flat-square" alt="Profile views"/>
+<img src="https://img.shields.io/github/followers/ayush1350?label=FOLLOWERS&style=flat-square&color=0284c7&logo=github" alt="GitHub followers"/>
+<img src="https://img.shields.io/badge/STATUS-OPEN_TO_OPPORTUNITIES-22c55e?style=flat-square" alt="Open to opportunities"/>
+<img src="https://img.shields.io/badge/LOCATION-INDIA-f59e0b?style=flat-square" alt="Located in India"/>
+
+</div>
 
 ---
 
-## 📊 GitHub Stats:
+<!-- ═══════════════════════════════════════════════════════════ -->
+<!--                         ABOUT ME                          -->
+<!-- ═══════════════════════════════════════════════════════════ -->
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ayush1350&layout=compact&theme=react&hide_border=true&cache_seconds=1800" alt="Top Languages" />
-  <img src="https://streak-stats.demolab.com?user=ayush1350&theme=dark&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" alt="GitHub Streak" />
-</p>
+## <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28" alt="Wave"/> A Little About Me
+
+I'm **Ayush Patel**, a Software Engineer with **2.5+ years of development experience**, including an internship, specializing in modern frontend development and enterprise SaaS applications.
+
+Currently working as a **Full Stack Software Developer at Lamda Logs**, where I build scalable applications, solve complex business problems, and contribute to reliable production systems.
+
+My work goes beyond building interfaces. I focus on component architecture, application performance, data consistency, automated testing, and creating meaningful user experiences.
+
+- 💼 Building production-ready enterprise applications.
+- ⚛️ Specializing in React.js, Next.js, and TypeScript.
+- 🧩 Designing reusable and maintainable component architectures.
+- 🔗 Developing complex API integrations and business workflows.
+- 🧪 Writing automated tests and improving application reliability.
+- 🤝 Reviewing code, mentoring developers, and collaborating across teams.
+- 🌱 Expanding my knowledge of DSA, system design, and backend engineering.
+- 🎓 B.Tech in Computer Engineering — Ganpat University, 2024.
+- 📍 Based in Gujarat, India.
+- 🌐 Portfolio: **[ayush1350.vercel.app](https://ayush1350.vercel.app/)**
 
 ---
 
-## 📫 Connect With Me:
+<!-- ═══════════════════════════════════════════════════════════ -->
+<!--                    DEVELOPER SNAPSHOT                     -->
+<!-- ═══════════════════════════════════════════════════════════ -->
 
-<p align="center">
-  <a href="https://linkedin.com/in/ayush1350" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/LinkedIn-%230A66C2.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:ayushpatel2492002@gmail.com">
-    <img src="https://img.shields.io/badge/Email-%23D14836.svg?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://github.com/ayush1350" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/GitHub-%23181717.svg?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-</p>
+## ⚡ Developer Snapshot
+
+```typescript
+const ayush = {
+  name: "Ayush Patel",
+  role: "Software Engineer",
+  specialization: "Frontend Engineering",
+  experience: "2.5+ years",
+  company: "Lamda Logs",
+  location: "Gujarat, India",
+
+  expertise: {
+    frontend: [
+      "React.js",
+      "Next.js",
+      "TypeScript",
+      "JavaScript"
+    ],
+    stateManagement: [
+      "Redux Toolkit",
+      "TanStack Query",
+      "RTK Query"
+    ],
+    architecture: [
+      "Reusable Components",
+      "Enterprise SaaS",
+      "Role-Based Access Control",
+      "API Integration"
+    ],
+    testing: [
+      "Vitest",
+      "Unit Testing",
+      "Regression Testing"
+    ],
+    backend: {
+      level: "Foundational",
+      technologies: [
+        "Node.js",
+        "Express.js",
+        "MongoDB",
+        "MySQL"
+      ]
+    }
+  },
+
+  currentlyLearning: [
+    "Data Structures & Algorithms",
+    "System Design",
+    "Advanced Frontend Architecture",
+    "Backend Engineering"
+  ],
+
+  engineeringValues: [
+    "Clean Code",
+    "Performance",
+    "Accessibility",
+    "Scalability",
+    "Reliability"
+  ],
+
+  openToWork: true,
+  portfolio: "https://ayush1350.vercel.app/",
+
+  motto: "Build with purpose. Learn without
